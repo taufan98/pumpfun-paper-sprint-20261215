@@ -27,7 +27,7 @@ const TIER1 = {
   maxPriceUp: 2.5, // price vs create price
   stakeSol: 0.03,
 };
-const TIER2 = { maxAgeSlots: 5, minBuyers: 4, maxCreatorBuySol: 1.0, maxPriceUp: 3, minNetSol: 0.5, stakeSol: 0.01 };
+const TIER2 = { maxAgeSlots: 5, minBuyers: 5, maxCreatorBuySol: 1.0, maxPriceUp: 3, minNetSol: 0.5, stakeSol: 0.01 };
 // Pace filler: only if round trips are behind the pace a 6h window needs.
 const PACE = { afterSlots: 20_000, slotsPerCoin: 3_500, targetCoins: 24, maxAgeSlots: 10, minBuyers: 3, maxCreatorBuySol: 2.0, maxPriceUp: 3.5, stakeSol: 0.01 };
 
@@ -37,7 +37,7 @@ const MAX_REAL_SOL = 15; // entries are launches, not established curves
 const MAX_SELL_RATIO = 0.3; // sell SOL / buy SOL inside the window
 const MAX_BIG_SELL_SOL = 3;
 const NEAR_HIGH = 0.9; // price must be at least this share of its high
-const BUY_SLIPPAGE_BPS = 500; // refuse buys that ran >5% during latency
+const BUY_SLIPPAGE_BPS = 200; // refuse buys that ran >2% during latency
 const SELL_SLIPPAGE_BPS = 10_000; // exits always go through
 
 const STOP_LOSS = 0.15;
